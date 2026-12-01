@@ -477,6 +477,9 @@ footer .fc a{color:var(--accent);text-decoration:none;}
   padding:11px 22px;border-radius:30px;
 }
 #loader{display:none;}
+
+/* NOMBRE LEGIBLE (sin letra script): el nombre de la invitación nunca va en Great Vibes/Pinyon */
+.rsvp-para-nombre{font-family:'Cormorant Garamond',Georgia,serif!important;font-weight:700!important;font-style:normal!important;font-size:clamp(30px,8.6vw,42px)!important;line-height:1.18!important;letter-spacing:.01em!important;overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -786,7 +789,7 @@ footer .fc a{color:var(--accent);text-decoration:none;}
 
         <div class="eyebrow" data-es="Confirma tu Asistencia" data-en="Confirm Your Attendance">Confirma tu Asistencia</div>
         <h2 class="rsvp-title" data-es="Tu presencia lo <em>significa</em> todo" data-en="Your presence <em>means</em> everything">Tu presencia lo <em>significa</em> todo</h2>
-        <p class="rsvp-text" data-es="Por favor confirma tu asistencia antes del <strong>30 de noviembre de 2026</strong>. Nos hace mucha ilusi&oacute;n saber que estar&aacute;s ah&iacute;." data-en="Please confirm your attendance before <strong>November 30, 2026</strong>. It would mean so much to know you will be there.">Por favor confirma tu asistencia antes del <strong>30 de noviembre de 2026</strong>. Nos hace mucha ilusi&oacute;n saber que estar&aacute;s ah&iacute;.</p>
+        <p class="rsvp-text" data-es="Por favor confirma tu asistencia antes del <strong>15 de diciembre de 2026</strong>. Nos hace mucha ilusi&oacute;n saber que estar&aacute;s ah&iacute;." data-en="Please confirm your attendance before <strong>December 15, 2026</strong>. It would mean so much to know you will be there.">Por favor confirma tu asistencia antes del <strong>15 de diciembre de 2026</strong>. Nos hace mucha ilusi&oacute;n saber que estar&aacute;s ah&iacute;.</p>
 
         <div id="rsvpParaNote" class="rsvp-para" style="display:none">
           <span class="rsvp-para-lbl" data-es="Esta invitaci&oacute;n es para" data-en="This invitation is for">Esta invitaci&oacute;n es para</span>
@@ -821,7 +824,7 @@ footer .fc a{color:var(--accent);text-decoration:none;}
 
         <div class="rsvp-deadline">
           <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm.5 5v5.25l4.5 2.67-.75 1.23L11 13V7h1.5z"/></svg>
-          <span data-es="Fecha l&iacute;mite &middot; 30 Nov 2026" data-en="Deadline &middot; Nov 30, 2026">Fecha l&iacute;mite &middot; 30 Nov 2026</span>
+          <span data-es="Fecha l&iacute;mite &middot; 15 Dic 2026" data-en="Deadline &middot; Dec 15, 2026">Fecha l&iacute;mite &middot; 15 Dic 2026</span>
         </div>
       </div>
     </div>
@@ -1171,7 +1174,7 @@ function initEnvRain(){
 (function(){
   var PANEL_API = 'https://panel-invitados.vercel.app/api/confirmar';
   var RSVP_URL  = 'https://xv-isabella-serrano.vercel.app';
-  var DEADLINE  = new Date('2026-11-30T23:59:59-05:00');   /* 30 nov 2026 */
+  var DEADLINE  = new Date('2026-12-15T23:59:59-05:00');   /* 15 dic 2026 */
   var frozen    = Date.now() > DEADLINE.getTime();
   var ROJO      = '#a3311f';
   function T(es, en){ return (en && typeof LANG !== 'undefined' && LANG === 'en') ? en : es; }
